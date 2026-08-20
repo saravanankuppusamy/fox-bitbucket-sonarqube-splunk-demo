@@ -1,0 +1,8 @@
+2026-08-11 10:01:10 INFO user=john action=login status=success
+2026-08-11 10:02:21 INFO user=john action=create_order order=1001 status=success
+2026-08-11 10:03:02 ERROR order=1001 service=payment error=timeout
+2026-08-11 10:03:05 ERROR order=1002 service=payment error=timeout
+2026-08-11 10:04:10 INFO order=1003 service=payment status=completed
+2026-08-11 10:05:11 ERROR order=1004 service=inventory error=unavailable
+2026-08-11 10:06:21 INFO order=1005 status=completed
+2026-08-11 10:07:32 ERROR order=1006 service=payment error=timeout

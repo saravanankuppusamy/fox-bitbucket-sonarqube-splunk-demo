@@ -1,0 +1,23 @@
+image: python:3.11
+
+pipelines:
+  default:
+    - step:
+        name: Install and Test
+        caches:
+          - pip
+        script:
+          - pip install -r requirements.txt
+          - pytest
+
+# Optional SonarQube integration:
+#
+# Add a dedicated scanner image/step appropriate for your environment,
+# and store SONAR_TOKEN / SONAR_HOST_URL as secured repository variables.
+#
+# Example concept only:
+#
+#    - step:
+#        name: SonarQube Analysis
+#        script:
+#          - sonar-scanner
